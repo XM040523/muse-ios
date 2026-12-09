@@ -28,3 +28,5 @@ jobs:
         with:
           name: Muse-unsigned-ipa
           path: Muse-unsigned.ipa
+
+# Re-saved on the fork to register this workflow with GitHub Actions.
